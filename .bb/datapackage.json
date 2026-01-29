@@ -1,0 +1,174 @@
+{
+  "@context": "http://www.w3.org/ns/csvw",
+  "tables": [{
+    "url": "brick/data.parquet",
+    "tableSchema": {
+      "columns": [
+        {
+          "name": "ID",
+          "titles": "Compound Identifier",
+          "dc:description": "Unique identifier for the compound in AqSolDB",
+          "datatype": "string"
+        },
+        {
+          "name": "Name",
+          "titles": "Chemical Name",
+          "dc:description": "Common chemical name",
+          "datatype": "string"
+        },
+        {
+          "name": "InChI",
+          "titles": "InChI",
+          "dc:description": "Standard InChI string",
+          "datatype": "string",
+          "propertyUrl": "http://semanticscience.org/resource/CHEMINF_000113"
+        },
+        {
+          "name": "InChIKey",
+          "titles": "InChIKey",
+          "dc:description": "Standard InChI Key",
+          "datatype": "string",
+          "propertyUrl": "http://semanticscience.org/resource/CHEMINF_000059"
+        },
+        {
+          "name": "SMILES",
+          "titles": "SMILES",
+          "dc:description": "Simplified Molecular Input Line Entry System string",
+          "datatype": "string",
+          "propertyUrl": "http://semanticscience.org/resource/CHEMINF_000018"
+        },
+        {
+          "name": "Solubility",
+          "titles": "Aqueous Solubility (LogS)",
+          "dc:description": "Aqueous solubility value (LogS, mol/L)",
+          "datatype": "number",
+          "unit": "Log(mol/L)"
+        },
+        {
+          "name": "SD",
+          "titles": "Standard Deviation",
+          "dc:description": "Standard deviation of solubility values if multiple sources/measurements were merged",
+          "datatype": "number"
+        },
+        {
+          "name": "Ocurrences",
+          "titles": "Occurrences",
+          "dc:description": "Number of times this compound appeared in the source datasets",
+          "datatype": "integer"
+        },
+        {
+          "name": "Group",
+          "titles": "Data Partition",
+          "dc:description": "Group assignment (e.g., Train, Test, Validation) or source category",
+          "datatype": "string"
+        },
+        {
+          "name": "MolWt",
+          "titles": "Molecular Weight",
+          "dc:description": "Molecular weight",
+          "datatype": "number",
+          "propertyUrl": "http://semanticscience.org/resource/CHEMINF_000216"
+        },
+        {
+          "name": "MolLogP",
+          "titles": "LogP",
+          "dc:description": "Wildman-Crippen LogP value",
+          "datatype": "number"
+        },
+        {
+          "name": "MolMR",
+          "titles": "Molar Refractivity",
+          "dc:description": "Wildman-Crippen Molar Refractivity value",
+          "datatype": "number"
+        },
+        {
+          "name": "HeavyAtomCount",
+          "titles": "Heavy Atom Count",
+          "dc:description": "Number of heavy atoms",
+          "datatype": "number"
+        },
+        {
+          "name": "NumHAcceptors",
+          "titles": "H-Bond Acceptors",
+          "dc:description": "Number of Hydrogen Bond Acceptors",
+          "datatype": "number"
+        },
+        {
+          "name": "NumHDonors",
+          "titles": "H-Bond Donors",
+          "dc:description": "Number of Hydrogen Bond Donors",
+          "datatype": "number"
+        },
+        {
+          "name": "NumHeteroatoms",
+          "titles": "Heteroatoms",
+          "dc:description": "Number of heteroatoms",
+          "datatype": "number"
+        },
+        {
+          "name": "NumRotatableBonds",
+          "titles": "Rotatable Bonds",
+          "dc:description": "Number of rotatable bonds",
+          "datatype": "number"
+        },
+        {
+          "name": "NumValenceElectrons",
+          "titles": "Valence Electrons",
+          "dc:description": "Number of valence electrons",
+          "datatype": "number"
+        },
+        {
+          "name": "NumAromaticRings",
+          "titles": "Aromatic Rings",
+          "dc:description": "Number of aromatic rings",
+          "datatype": "number"
+        },
+        {
+          "name": "NumSaturatedRings",
+          "titles": "Saturated Rings",
+          "dc:description": "Number of saturated rings",
+          "datatype": "number"
+        },
+        {
+          "name": "NumAliphaticRings",
+          "titles": "Aliphatic Rings",
+          "dc:description": "Number of aliphatic rings",
+          "datatype": "number"
+        },
+        {
+          "name": "RingCount",
+          "titles": "Ring Count",
+          "dc:description": "Total ring count",
+          "datatype": "number"
+        },
+        {
+          "name": "TPSA",
+          "titles": "TPSA",
+          "dc:description": "Topological Polar Surface Area",
+          "datatype": "number"
+        },
+        {
+          "name": "LabuteASA",
+          "titles": "Labute ASA",
+          "dc:description": "Labute's Approximate Surface Area",
+          "datatype": "number"
+        },
+        {
+          "name": "BalabanJ",
+          "titles": "Balaban's J",
+          "dc:description": "Balaban's J index",
+          "datatype": "number"
+        },
+        {
+          "name": "BertzCT",
+          "titles": "BertzCT",
+          "dc:description": "Bertz complexity index",
+          "datatype": "number"
+        }
+      ],
+      "primaryKey": "ID",
+      "aboutUrl": "http://biobricks.ai/brick/aqsoldb-solubility/{ID}"
+    }
+  }],
+  "dc:conformsTo": "http://www.w3.org/ns/csvw"
+}

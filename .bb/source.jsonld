@@ -1,0 +1,44 @@
+{
+  "@context": "../../context/source.context.jsonld",
+  "@type": "dcat:Dataset",
+  "@id": "https://biobricks.ai/bricks/aqsoldb-solubility",
+  "dcterms:title": "AqSolDB: A curated reference set of aqueous solubility and 2D descriptors for a diverse set of compounds",
+  "dcterms:description": "BioBricks packaging (parquet) of AqSolDB, a curated aqueous solubility dataset of 9,982 unique compounds with standardized LogS values and 2D descriptors, merged from nine publicly available solubility datasets. stages/01_download.py fetches the curated-solubility-dataset file from Harvard Dataverse record doi:10.7910/DVN/OVHAW8 (Sorkun, Khetan & Er, Scientific Data 6:143, 2019).",
+  "dcterms:license": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "biobricks:licenseName": "CC0 1.0",
+  "biobricks:licenseClass": "open",
+  "biobricks:merckCommercialUse": "permitted",
+  "biobricks:licenseEvidence": [
+    {
+      "source": "https://dataverse.harvard.edu/api/datasets/:persistentId/?persistentId=doi:10.7910/DVN/OVHAW8",
+      "quote": "License Name: CC0 1.0; License URI: http://creativecommons.org/publicdomain/zero/1.0 (Dataverse API 'license' object for the AqSolDB dataset).",
+      "confidence": "high"
+    },
+    {
+      "source": ".bb/provenance.jsonld",
+      "quote": "\"dcterms:license\": \"CC0 1.0\" ... \"schema:name\": \"AqSolDB: A Curated Aqueous Solubility Dataset\", \"dcterms:publisher\": \"Harvard Dataverse\"",
+      "confidence": "high"
+    },
+    {
+      "source": "stages/01_download.py",
+      "quote": "DATASET_DOI = \"doi:10.7910/DVN/OVHAW8\"  # download from dataverse.harvard.edu access/datafile",
+      "confidence": "high"
+    }
+  ],
+  "biobricks:reviewed": false,
+  "biobricks:reviewNotes": "Determined by BioBricks licensing-provenance annotation agent. The download stage pulls AqSolDB from Harvard Dataverse doi:10.7910/DVN/OVHAW8; the Dataverse API license object reports CC0 1.0 (public-domain dedication), consistent with the repo's own .bb/provenance.jsonld. AqSolDB itself is a merge of nine public solubility datasets normalized by the AMD group; CC0 places the curated compilation in the public domain, so licenseClass=open and commercial use is permitted. No human action required beyond confirming the CC0 label persists on the Dataverse landing page.",
+  "dcterms:creator": "Murat Cihan Sorkun, Abhishek Khetan, Suleyman Er",
+  "dcterms:publisher": "Harvard Dataverse",
+  "dcterms:bibliographicCitation": "Sorkun, M.C., Khetan, A. & Er, S. AqSolDB, a curated reference set of aqueous solubility and 2D descriptors for a diverse set of compounds. Sci Data 6, 143 (2019). https://doi.org/10.1038/s41597-019-0151-1",
+  "dcterms:identifier": "10.7910/DVN/OVHAW8",
+  "prov:wasDerivedFrom": [
+    {
+      "@type": "dcat:Dataset",
+      "@id": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/OVHAW8",
+      "dcterms:title": "AqSolDB: A curated reference set of aqueous solubility and 2D descriptors for a diverse set of compounds",
+      "dcterms:license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "dcterms:publisher": "Harvard Dataverse",
+      "dcat:downloadURL": "https://dataverse.harvard.edu/api/access/datafile/"
+    }
+  ]
+}
